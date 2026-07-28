@@ -208,4 +208,4 @@ class SmsSender:
 
 ## References
 
-- [When to Repeat Yourself - Franco Fernando's Newsletter](https://newsletter.francofernando.com/p/when-to-repeat-yourself?ref=dailydev)
+- [When to Repeat Yourself - Franco Fernando's Newsletter](https://newsletter.francofernando.com/p/when-to-repeat-yourself)
